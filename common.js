@@ -48,6 +48,13 @@ Object.defineProperty(Array.prototype, 'transpose2D', {
   },
 })
 
+Object.defineProperty(Array.prototype, 'uniques', {
+  enumerable: false,
+  value: function () {
+    return this.filter((e, i, a) => a.indexOf(e) === i)
+  },
+})
+
 Object.defineProperty(String.prototype, 'reverse', {
   enumerable: false,
   value: function () {
